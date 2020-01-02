@@ -1,11 +1,12 @@
-これらのファイルはJSON形式で定義されおります。
-編集にはVisual Studio Codeなどのエディターを使用して、JSONとしてエラーが無いように記述してください。
-https://azure.microsoft.com/ja-jp/products/visual-studio-code/
-Settings.Current.json に定義されていない設定は Settings.Default.json によって補完されます。
+- これらのファイルはJSON形式で定義されおります。
+- 編集にはVisual Studio Codeなどのエディターを使用して、JSONとしてエラーが無いように記述してください。
+- https://azure.microsoft.com/ja-jp/products/visual-studio-code/
+- Settings.Current.json に定義されていない設定は Settings.Default.json によって補完されます。
+- Settings.Default.json は既定値が定義されていますので、編集する必要がある場合は Settings.Current.json を編集・追加してください。Upgrade.batでは確認なしに上書きされます。
 
 # 既定値は以下のファイルを参照してください
-https://github.com/morokoshi/Cleanup-WsusContents/blob/master/Cleanup-WsusContents/Cleanup-WsusContents/Assets/Settings.Current.json
-https://github.com/morokoshi/Cleanup-WsusContents/blob/master/Cleanup-WsusContents/Cleanup-WsusContents/Assets/Settings.Default.json
+- https://github.com/morokoshi/Cleanup-WsusContents/blob/master/Cleanup-WsusContents/Cleanup-WsusContents/Assets/Settings.Current.json
+- https://github.com/morokoshi/Cleanup-WsusContents/blob/master/Cleanup-WsusContents/Cleanup-WsusContents/Assets/Settings.Default.json
 
 # Wsus
 - WSUSが構成されているサーバー上で実施されることを想定していますので、変更する必要はありません。
